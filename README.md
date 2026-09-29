@@ -1,82 +1,48 @@
 # Kauã Victor Silva Araújo
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"></br></br>
-<img src="https://cdn.simpleicons.org/python/000/fff" width="30" align="center"> &nbsp;
-<img src="https://cdn.simpleicons.org/rust/000/fff" width="30" align="center"> &nbsp;
-<img src="https://avatars.githubusercontent.com/u/276006?s=200&v=4" width="30" align="center">
 
-Estudante do Ensino Médio Técnico em Vendas com forte interesse em tecnologia, desenvolvimento de software, automação e segurança da informação.
+> Estudante do Ensino Médio Técnico em Vendas | Focado em Análise de Dados, Automação e IA
 
-Meu aprendizado acontece principalmente por meio de projetos práticos, estudo independente e experimentação. Gosto de compreender como sistemas funcionam internamente, desde a lógica de negócio até sua implementação técnica.
+Sou estudante na **ECIT João Roberto Borges de Souza** (Mangabeira/PB), estagiário pelo programa **Primeira Chance** e aspirante a ingressar na **UFPB** na área de Ciência de Dados e Inteligência Artificial.
 
-Atualmente desenvolvo projetos envolvendo desenvolvimento web (com React ou Wordpress), automação, comunicação segura, armazenamento de dados e integração entre tecnologia e processos organizacionais.
+Meu aprendizado é autodidata e guiado pela prática: uno minha vivência em processos de vendas e negócios à tecnologia, buscando automatizar rotinas, tratar dados e entender o impacto real da IA no mercado.
 
 ---
 
-## Áreas de Interesse
+### 🎯 Foco Atual & Estudos
 
-* Desenvolvimento de Software
-
-* Automação de Processos
-
-* Segurança da Informação
-
-* Arquitetura de Sistemas
-
-* Desenvolvimento Web
-
-* Ferramentas Digitais para Negócios
+- 🐍 **Python:** Automação de processos, manipulação de arquivos/planilhas e fundamentos práticos de IA/Machine Learning.
+- 🔥 **Mojo:** Explorando ativamente a linguagem como aposta para o futuro de computação de alto desempenho em IA.
+- 📊 **Negócios & Marketing:** Conectando análise de dados à inteligência comercial e otimização de fluxos operacionais.
+- 🌐 **Web:** Experiência prática com WordPress na criação e estruturação de portais, blogs e sites institucionais.
 
 ---
 
-## Tecnologias
+### 🛠️ Tecnologias & Ferramentas
 
-### Linguagens
+**Linguagens & Dados**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mojo-FF4500?style=for-the-badge&logo=mojo&logoColor=white"/>
 
-- Python
-- Rust (Aprendendo)
-- HTML
-- CSS
-- PHP (básico)
-
-### Desenvolvimento Web
-
-- WordPress
-- Elementor
-- Elementor Pro
-- WpBakery
-
-### Ferramentas
-
-<img src="https://cdn.simpleicons.org/github/000/fff" width="18" align="center"> GitHub
-
-<img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/dce03b60176bbf61c833cdacf57ff7598f3b36ea/icons/vscode.svg" width="18" align="center"> VS Code
-
-<img src="https://cdn.simpleicons.org/linux/000/fff" width="18" align="center"> Linux
-
-<img src="https://raw.githubusercontent.com/material-extensions/vscode-material-icon-theme/dce03b60176bbf61c833cdacf57ff7598f3b36ea/icons/google.svg" width="18" align="center"> Google Workspace
+**Presença Digital & Ferramentas**
+<br/>
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 
 ---
 
-## Competências
+### 📌 Diferenciais & Objetivos
 
-<img src="https://cdn.simpleicons.org/readthedocs/000/fff" width="18" align="center"> Documentação e organização de informações
-
-<img src="https://cdn.simpleicons.org/codeforces/000/fff" width="18" align="center"> Resolução de problemas
-
-<img src="https://cdn.simpleicons.org/bookstack/000/fff" width="18" align="center"> Aprendizado autodidata
-
-<img src="https://cdn.simpleicons.org/docker/000/fff" width="18" align="center"> Implantação de ferramentas digitais
-
-<img src="https://cdn.simpleicons.org/linux/000/fff" width="18" align="center"> Suporte operacional
-
-<img src="https://cdn.simpleicons.org/apachekafka/000/fff" width="18" align="center"> Integração entre tecnologia e processos de negócio
-
-<img src="https://cdn.simpleicons.org/n8n/000/fff" width="18" align="center"> Automação
+* **Visão de Negócios:** Formação técnica e estágio em vendas, o que me dá facilidade em entender regras de negócio, comunicação com stakeholders e necessidades reais de clientes.
+* **Autonomia:** Capacidade de pesquisa contínua e aprendizado autodidata de novas stacks.
+* **Meta Acadêmica:** Graduação em Ciência de Dados / Inteligência Artificial na Universidade Federal da Paraíba (UFPB).
 
 ---
 
-## Objetivos
+### 📬 Onde me encontrar
 
-Continuar desenvolvendo competências em programação, automação e arquitetura de sistemas, construindo soluções que unam tecnologia, eficiência operacional e resolução de problemas reais.
-
-Busco oportunidades que permitam aplicar conhecimento técnico, desenvolver experiência profissional e contribuir para projetos com impacto prático.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kvs-victor/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kvsdece)
