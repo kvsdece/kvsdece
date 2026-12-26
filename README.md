@@ -1,8 +1,8 @@
 # Kauã Victor Silva Araújo
 
-> Estudante do Ensino Médio Técnico em Vendas | Focado em Análise de Dados, Automação e IA
+> Técnico em Vendas | Focado em Análise de Dados, Automação e IA
 
-Sou estudante na **ECIT João Roberto Borges de Souza** (Mangabeira/PB), estagiário pelo programa **Primeira Chance** e aspirante a ingressar na **UFPB** na área de Ciência de Dados e Inteligência Artificial.
+Formado na **ECIT João Roberto Borges de Souza** (Mangabeira/PB), ex-estagiário pelo programa **Primeira Chance** e aspirante a ingressar na **UFPB** na área de Ciência de Dados e Inteligência Artificial.
 
 Meu aprendizado é autodidata e guiado pela prática: uno minha vivência em processos de vendas e negócios à tecnologia, buscando automatizar rotinas, tratar dados e entender o impacto real da IA no mercado.
 
@@ -41,8 +41,3 @@ Meu aprendizado é autodidata e guiado pela prática: uno minha vivência em pro
 * **Meta Acadêmica:** Graduação em Ciência de Dados / Inteligência Artificial na Universidade Federal da Paraíba (UFPB).
 
 ---
-
-### 📬 Onde me encontrar
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kvs-victor/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kvsdece)
